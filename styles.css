@@ -7,3 +7,7 @@
 /* Preserve logo proportions and keep anchor targets below sticky header. */
 html{scroll-padding-top:100px}
 @media(max-width:640px){html{scroll-padding-top:85px}}
+
+/* v04: explicit footer logo box */
+.footer .footer-brand img{width:180px!important;height:auto!important;aspect-ratio:600 / 124;object-fit:contain;display:block;}
+@media(max-width:640px){.footer .footer-brand img{width:155px!important;}}
