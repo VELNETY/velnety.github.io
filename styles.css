@@ -11,3 +11,7 @@ html{scroll-padding-top:100px}
 /* v04: explicit footer logo box */
 .footer .footer-brand img{width:180px!important;height:auto!important;aspect-ratio:600 / 124;object-fit:contain;display:block;}
 @media(max-width:640px){.footer .footer-brand img{width:155px!important;}}
+
+/* Align the gameplay section exactly below the sticky header. */
+#overview{scroll-margin-top:-23px}
+@media(max-width:640px){#overview{scroll-margin-top:-19px}}
